@@ -81,8 +81,7 @@ kiroween-dashboard/
 |-- LICENSE                     # MIT
 |-- screenshot-desktop.png      # 1280x800 verification capture
 |-- screenshot-mobile.png       # 390x844 verification capture
-|-- console.log                 # headless stderr with one host-only D-Bus line filtered
-|-- console-raw.log             # unfiltered headless stderr (container D-Bus message)
+|-- demo.mp4                    # 71-second demo video
 `-- .kiro/
     |-- steering/
     |   |-- product.md          # product overview and Costume Contest angle
